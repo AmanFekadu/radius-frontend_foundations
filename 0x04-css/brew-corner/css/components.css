@@ -1,7 +1,14 @@
-.nav-link {
+.nav {
+  background-color: var(--color-primary);
+}
+
+.nav__link {
   padding: 0.5em 1em;
   color: white;
-  background-color: #6f4e37;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-weight: 700;
 }
 
 .hero {
@@ -12,29 +19,33 @@
   background-position: center;
 }
 
-.menu-card {
-  background-color: #fff8f0;
-  border: 2px solid rgb(111, 78, 55);
-  border-radius: 10px;
+.card {
+  background-color: var(--color-bg);
+  border-radius: var(--radius-md);
   box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-.menu-card h2 {
+.card--featured {
+  border-color: var(--color-accent);
+}
+
+.card__title {
   font-size: 1.5rem;
-  color: saddlebrown;
+  font-weight: 700;
+  color: var(--color-primary);
 }
 
 .avatar {
   width: 80px;
   height: 80px;
-  background-color: #d9a066;
+  background-color: var(--color-accent);
   border-radius: 50%;
 }
 
 .specials {
   height: 120px;
-  border: 2px solid black;
+  border: 2px solid var(--color-primary);
   overflow: auto;
-  margin: 20px;
-  padding: 10px;
+  margin: var(--space-md);
+  padding: var(--space-sm);
 }
