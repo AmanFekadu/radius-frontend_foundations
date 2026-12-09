@@ -1,0 +1,40 @@
+.nav-link {
+  padding: 0.5em 1em;
+  color: white;
+  background-color: #6f4e37;
+}
+
+.hero {
+  height: 200px;
+  background-color: hsl(30, 40%, 60%);
+  background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200");
+  background-size: cover;
+  background-position: center;
+}
+
+.menu-card {
+  background-color: #fff8f0;
+  border: 2px solid rgb(111, 78, 55);
+  border-radius: 10px;
+  box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card h2 {
+  font-size: 1.5rem;
+  color: saddlebrown;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  background-color: #d9a066;
+  border-radius: 50%;
+}
+
+.specials {
+  height: 120px;
+  border: 2px solid black;
+  overflow: auto;
+  margin: 20px;
+  padding: 10px;
+}
