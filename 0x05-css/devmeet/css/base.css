@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.5;
+  margin: 0;
+  padding: 16px;
+}
+
+#about {
+  margin-bottom: 24px;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #999;
+  margin: 12px 0;
+}
+
+.card p {
+  margin: 0;
+}
