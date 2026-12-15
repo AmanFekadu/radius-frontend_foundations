@@ -1,0 +1,37 @@
+.hero {
+  height: 240px;
+  background-image: url("../hero.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.hero__title {
+  margin: 0;
+  color: white;
+  font-size: 2.5rem;
+  text-shadow: 0 2px 6px rgb(0 0 0 / 60%);
+}
+
+.card {
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
+  background-color: white;
+}
+
+.card__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+}
+
+.schedule-wrap {
+  height: 200px;
+  border: 1px solid #999;
+  overflow: auto;
+}

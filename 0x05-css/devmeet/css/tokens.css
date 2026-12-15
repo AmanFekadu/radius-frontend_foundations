@@ -1,0 +1,12 @@
+:root {
+  --color-primary: #4f46e5;
+  --color-accent: hsl(24, 95%, 55%);
+  --color-text: #1f2933;
+  --color-bg: #f8fafc;
+
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+
+  --radius-md: 8px;
+}

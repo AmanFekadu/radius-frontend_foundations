@@ -4,7 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevMeet - Developer Event</title>
-  <link rel="stylesheet" href="css/base.css">
+ 
+  <link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <div class="page">
@@ -19,6 +25,10 @@
 
     <main class="page__main">
 
+        <section class="hero">
+        <h1 class="hero__title">DevMeet 2026</h1>
+        </section>
+
       <section id="about">
         <h2>About DevMeet</h2>
         <p>DevMeet is a one-day event for web developers to learn, share and connect.</p>
@@ -28,21 +38,25 @@
         <h2>Speakers</h2>
 
         <article class="card">
+            <div class="card__avatar"></div>
           <h3 class="card__title">Speaker One</h3>
           <p>Talks about HTML and accessibility.</p>
         </article>
 
         <article class="card">
+            <div class="card__avatar"></div>
           <h3 class="card__title">Speaker Two</h3>
           <p>Talks about CSS and design systems.</p>
         </article>
 
         <article class="card">
+            <div class="card__avatar"></div>
           <h3 class="card__title">Speaker Three</h3>
           <p>Talks about Git and teamwork.</p>
         </article>
 
         <article class="card">
+            <div class="card__avatar"></div>
           <h3 class="card__title">Speaker Four</h3>
           <p>Talks about performance on the web.</p>
         </article>
@@ -50,6 +64,7 @@
 
       <section id="schedule">
         <h2>Schedule</h2>
+        <div class="schedule-wrap">
         <table class="schedule">
           <caption>DevMeet event schedule</caption>
           <thead>
@@ -80,8 +95,19 @@
               <td>Fast websites</td>
               <td>Speaker Four</td>
             </tr>
+            <tr>
+  <th scope="row">16:30</th>
+  <td>Closing panel</td>
+  <td>All speakers</td>
+</tr>
+<tr>
+  <th scope="row">17:30</th>
+  <td>Networking</td>
+  <td>Everyone</td>
+</tr>
           </tbody>
         </table>
+    </div>
       </section>
 
     </main>
