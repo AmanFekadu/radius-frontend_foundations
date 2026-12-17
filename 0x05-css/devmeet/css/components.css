@@ -1,6 +1,6 @@
 .hero {
   height: 240px;
-  background-image: url("../hero.png");
+  background-image: url("../image.png");
   background-size: cover;
   background-position: center;
   display: flex;
@@ -18,9 +18,22 @@
 }
 
 .card {
+  position: relative;
   border-radius: var(--radius-md);
   box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
   background-color: white;
+}
+
+.card__badge {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  background-color: var(--color-accent);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-md);
 }
 
 .card__avatar {
@@ -35,3 +48,59 @@
   border: 1px solid #999;
   overflow: auto;
 }
+
+.page__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--color-bg);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.button {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: var(--space-sm) var(--space-md);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav__link:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.button:hover {
+  background-color: var(--color-accent);
+}
+
+.nav__link:focus,
+.button:focus,
+.form input:focus {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.schedule tbody tr:nth-child(even) {
+  background-color: rgb(79 70 229 / 10%);
+}
+
+.schedule tbody tr:first-child {
+  font-weight: 700;
+}
+
+.form__label--required::after {
+  content: " *";
+  color: var(--color-accent);
+}
+
+.hero__title::before {
+  content: "\201C";
+  margin-right: 0.25em;
+}
+
